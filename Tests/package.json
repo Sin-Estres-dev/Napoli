@@ -7,8 +7,8 @@
     "postinstall": "node bin/npm-postinstall.js NapoliTests"
   },
   "devDependencies": {
-    "mocha": "^10.1.0",
-    "node-gyp": "^9.3.0",
+    "mocha": "^10.8.2",
+    "node-gyp": "^12.2.0",
     "prettier": "2.7.1"
   }
 }
